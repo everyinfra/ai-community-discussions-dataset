@@ -1,0 +1,154 @@
+{
+  "repo": "ai-community-discussions-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "ai_coding_stackexchange_discussions.parquet",
+      "rows": 27998,
+      "bytes": 30471108,
+      "columns": [
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "created_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "story_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "parent_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "query",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "raw_html",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score",
+          "type": "DOUBLE"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "ai_coding_questions_rag_slice.parquet",
+      "rows": 12120,
+      "bytes": 887106,
+      "columns": [
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "created_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "reddit_ai_developers_live_2026_12.parquet",
+      "rows": 60,
+      "bytes": 22552,
+      "columns": [
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "subreddit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_username",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "like_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "comment_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "posted_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "column": "flair",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "captured_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
